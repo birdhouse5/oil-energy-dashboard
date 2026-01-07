@@ -1,0 +1,9 @@
+Company,Ticker,Price_Records,Dividend_Records,EPS_Records,PE_Records,Status
+Shell,SHEL,5028,79,119,79,OK
+Exxon Mobil,XOM,5028,80,119,78,OK
+Repsol,REP.MC,5107,43,0,2,OK
+Chevron,CVX,5028,80,119,77,OK
+TotalEnergies,TTE,5028,70,100,79,OK
+BP,BP,5028,77,119,75,OK
+ConocoPhillips,COP,5028,88,119,68,OK
+Var Energi,VAR.OL,976,15,0,2,OK

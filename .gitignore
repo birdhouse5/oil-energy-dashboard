@@ -1,0 +1,17 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+*.pyo
+.env
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+
+# Keep data files for deployment (they contain the fetched stock data)
+# If you want to exclude them, uncomment:
+# data/
